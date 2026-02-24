@@ -1,0 +1,295 @@
+.content {
+    background: #d7e9f7;
+    background: linear-gradient(133deg, rgba(193, 217, 246, 0.656) 49%, rgb(245, 241, 241) 49%);
+    width: 100%;
+    /* height: 100vh; */
+}
+
+.nvbar {
+    border-radius: 50px;
+    padding: 0px 20px;
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+
+
+
+.nav-item {
+    padding: 10px 0px;
+    font-size: 16px;
+    font-size: 16px;
+    justify-content: space-between;
+    color: black;
+}
+
+.nav-item a {
+    text-decoration: none;
+}
+
+.nav-item:hover a {
+    color: #0d83fd;
+}
+
+.column1 {
+    background-color: #E1EFFF;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+    color: #0d83fd;
+    font-weight: 500;
+    border: 0px;
+}
+
+.header {
+    /* font-size: 3.5rem; */
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.para {
+    font-size: 1.1rem;
+    color: #555;
+
+}
+
+.button a {
+
+    padding: 0.75rem 2.5rem;
+
+    font-weight: 500;
+}
+
+.column2 {
+    background-color: rgb(255 255 255);
+}
+
+.listul {
+    list-style: none;
+    font-size: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.listul li {
+
+
+    list-style-image: url(/circle-check-solid\ \(3\).svg);
+
+
+    margin-bottom: 1rem;
+    
+}
+
+.header1 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #2d465e;
+}
+
+.image1 {
+    position: absolute;
+    top: 115%;
+    right: 35%;
+    width: 20%;
+    border-radius: 20px;
+    border: 8px solid white;
+}
+
+.image {
+    margin-top: 150px;
+    position: relative;
+}
+
+.aboutpara {
+    color:
+        color-mix(in srgb, #212529, transparent 20%);
+    font-size: 1rem;
+
+}
+
+@media screen and (max-width: 991px) {
+    .image1 {
+        position: static;
+        width: 100%;
+    }
+
+    .image {
+        width: 100%;
+    }
+    .listul{
+
+        padding-left:20px ;
+    }
+    .listul li{
+
+            
+    }
+}
+
+
+
+.fonticon {
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 15px rgba(16, 16, 16, 0.06);
+
+    margin-right: 50px;
+}
+
+.fonticon1 {
+    font-size: 18px;
+    border: 1px solid black;
+}
+
+.ullist {
+    list-style: none;
+    padding: 0;
+}
+
+.header2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2d465e;
+}
+
+.feature {
+
+
+    color: #ffffff;
+
+}
+
+.head1 {
+
+    color: #2d465e;
+    font-size: 14px;
+    text-align: center;
+}
+
+.feature:hover {
+    color: #0d83fd !important;
+    background-color: white !important;
+
+}
+
+.box {
+    background-color: #fff3e2;
+    /* padding: 40px 30px; */
+    border-radius: 10px;
+
+}
+
+.box1 {
+    background-color: #deedfd;
+    /* padding: 40px 30px; */
+    border-radius: 10px;
+}
+
+.box2 {
+    background-color: #d5f1e4;
+    /* padding: 40px 30px; */
+    border-radius: 10px;
+}
+
+.box3 {
+    background-color: #fdeded;
+    /* padding: 40px 30px; */
+    border-radius: 10px;
+}
+
+.icons {
+    border-radius: 50%;
+    background-color: #ECF5FF;
+    width: 60px;
+    height: 60px;
+    background-color: #ECF5FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.size {
+
+    color: #2d465e;
+}
+
+
+@media screen and (max-width: 991px) {
+
+    .icons {
+
+        margin-left: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+.testimonial {
+    padding: 30px;
+
+}
+
+.shdow:hover {
+    box-shadow: 0px 2px 30px rgba(0, 0, 0, 0.08);
+
+}
+
+.shdow {
+    padding: 30px;
+}
+
+.newtable {
+
+    width: 80%;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+
+@media screen and (max-width:991px) {
+
+    .reviewcols {
+
+        margin-bottom: 20px;
+    }
+
+
+    .reviewcols2 {
+
+        margin-top: 50px;
+    }
+
+    .newbtn{
+
+        display: none !important;
+    }
+}
+
+.fonts {
+    font-size: 40px;
+    color: #2d465e;
+    font-weight: 700;
+    border: 0px;
+}
+
+.fonts1 {
+    font-size: 16px;
+    font-weight: 700;
+
+}
+
+.color1 {
+    background-color: white !important;
+    border: 0px;
+}
+
+.fonts1:hover {
+    color: #0d83fd;
+}
+
+.horzontal {
+    border: 2px solid #0d83fd;
+    width: 5%;
+    margin: auto;
+}
